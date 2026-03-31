@@ -1,0 +1,148 @@
+/* ===============================
+   GLOBAL PETUGAS
+================================ */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* ===============================
+   BUTTON TAMBAH PARKIR
+================================ */
+a[href*="masuk"] {
+    display: inline-block;
+    background: #27ae60;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+}
+
+a[href*="masuk"]:hover {
+    background: #219150;
+}
+
+/* ===============================
+   TABLE STYLE
+================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+table th {
+    background: #2c3e50;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+table td {
+    padding: 8px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f2f2f2;
+}
+
+/* ===============================
+   STATUS BADGE
+================================ */
+td:nth-child(4) {
+    font-weight: bold;
+}
+
+/* ===============================
+   TOMBOL KELUAR
+================================ */
+a[href*="keluar"] {
+    background: #e74c3c;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+a[href*="keluar"]:hover {
+    background: #c0392b;
+}
+
+/* ===============================
+   FORM PARKIR MASUK
+================================ */
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    max-width: 450px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+button[type="submit"] {
+    background: #3498db;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #2980b9;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    table th, table td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    form {
+        max-width: 100%;
+    }
+}
